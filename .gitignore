@@ -1,0 +1,30 @@
+# Environment variables
+.env
+*.env
+smart-goal-converter/backend/.env
+
+# API keys
+*api*key*
+*secret*
+*token*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+smart-goal-converter/backend/venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
